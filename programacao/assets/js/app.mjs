@@ -1147,6 +1147,7 @@ function renderPatrocinio() {
   $('#rodape').innerHTML = `
     <p><b>Prévia.</b> A grade reproduz a forma da programação do SBSeg 2026 (tipos de atividade, horários e ocupação das salas), transposta para as datas de 2027. Artigos, palestrantes, coordenação, salas e patrocinadores de 2027 ainda serão definidos.</p>
     <p>Esta página funciona sem rede depois da primeira visita e guarda a sua grade apenas neste navegador. Nenhum dado seu sai do aparelho.</p>
+    <p class="rodape__sbc">Realização <a href="https://www.sbc.org.br/"><img src="../assets/img/logo-sbc.webp" width="49" height="72" loading="lazy" alt="Sociedade Brasileira de Computação (SBC)"></a></p>
     <p><a href="../">Site do SBSeg 2027</a> · <a href="../chamadas/">Chamadas</a></p>`;
 }
 

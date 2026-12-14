@@ -144,6 +144,33 @@ a:hover {
   height: auto;
 }
 
+/* Marca do evento e, ao lado, a logo da SBC (Realização), como nas edições anteriores. */
+.topo__marcas {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 1rem;
+}
+
+.marca-sbc {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-left: 1rem;
+  border-left: 1px solid var(--linha);
+  color: var(--apagado);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.marca-sbc img {
+  width: auto;
+  height: 2.9rem;
+}
+
 /* "27" no laranja do frevo, como na marca da programação. */
 .marca em {
   font-style: normal;
@@ -932,6 +959,33 @@ figcaption {
   margin-top: -2.5rem;
   margin-bottom: 2.5rem;
   background: var(--sombrinha);
+}
+
+/* Logo da SBC no rodapé, sobre placa branca (a logo tem fundo branco). */
+.rodape__realizacao {
+  margin-bottom: 1.5rem;
+}
+
+.rodape__rotulo {
+  margin-bottom: 0.5rem;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.rodape__realizacao a {
+  display: inline-block;
+  padding: 0.6rem 0.75rem;
+  border-radius: 6px;
+  background: #fff;
+  line-height: 0;
+}
+
+.rodape__realizacao img {
+  width: auto;
+  height: 6.75rem;
 }
 
 .rodape__titulo {

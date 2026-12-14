@@ -14,14 +14,15 @@
 // Subir a versão descarta o cache anterior no activate, então uma correção
 // chega ao aparelho na visita seguinte em vez de ficar mais um ciclo na cópia
 // velha por causa do stale-while-revalidate.
-const VERSAO = 'sbseg27-previa-v6';
+const VERSAO = 'sbseg27-previa-v7';
 const ESSENCIAIS = [
   './',
   'index.html',
-  'assets/css/app.css?v=6',
-  'assets/js/app.mjs?v=6',
+  'assets/css/app.css?v=7',
+  'assets/js/app.mjs?v=7',
   'data/programacao.json',
   '../assets/img/logo-sbseg2027.png',   // vai no cabeçalho de todas as telas
+  '../assets/img/logo-sbc.webp',        // logo da SBC (Realização) no cabeçalho
   '../assets/img/favicon.png',
   '../assets/menu.js',                 // menu Informações do cabeçalho
 ];

@@ -143,6 +143,16 @@ button { font: inherit; color: inherit; }
 .site-marca img { width: 2.9rem; height: auto; }
 .site-marca em { font-style: normal; color: var(--magenta); }
 
+/* Marca do evento e, ao lado, a logo da SBC (Realização), como no site. */
+.site-marcas { display: flex; flex: none; align-items: center; gap: 1rem; }
+.site-sbc {
+  display: flex; align-items: center; gap: 0.5rem;
+  padding-left: 1rem; border-left: 1px solid var(--filete);
+  color: var(--tinta-2); font-size: 0.68rem; font-weight: 600;
+  letter-spacing: 0.08em; text-decoration: none; text-transform: uppercase;
+}
+.site-sbc img { width: auto; height: 2.9rem; }
+
 .site-menu {
   display: flex;
   flex-basis: 100%;
@@ -933,3 +943,7 @@ body[data-vista="completa"] .abas { display: none; }
 
 .aviso-previa a { color: var(--magenta); font-weight: 600; }
 
+
+/* Logo da SBC (Realização) no rodapé da programação. */
+.rodape__sbc { display: flex; align-items: center; gap: 0.75rem; margin-top: 10px; }
+.rodape__sbc img { display: block; width: auto; height: 4.5rem; }
